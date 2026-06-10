@@ -1976,7 +1976,7 @@ h3 {
 }
 
 .footer-bottom p:first-of-type::before {
-  content: "\00a9 DIGIPLUS. All Rights Reserved.";
+  content: "\00a9 Balaji. All Rights Reserved.";
   color: var(--muted);
   font-size: 0.78rem;
 }

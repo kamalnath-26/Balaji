@@ -303,7 +303,7 @@ document.addEventListener("DOMContentLoaded", () => {
       `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nSubject: ${projectSubject}\n\nMessage:\n${message}`
     );
 
-    window.location.href = `mailto:hello@digiplus.in?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:rameshbalaji1206@gmail.com?subject=${subject}&body=${body}`;
     projectForm.reset();
     closeProjectModal();
   });
