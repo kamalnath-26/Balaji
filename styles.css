@@ -1321,6 +1321,141 @@ h3 {
   object-fit: cover;
 }
 
+.skills-showcase {
+  grid-template-columns: minmax(360px, 1.18fr) minmax(340px, 0.92fr);
+  gap: 68px;
+  min-height: 650px;
+  align-items: center;
+}
+
+#skills .skill-visual {
+  min-height: 560px;
+  display: grid;
+  align-items: center;
+}
+
+#skills .about-ai-card {
+  width: 100%;
+  min-height: 560px;
+  position: relative;
+  overflow: hidden;
+  border-color: rgba(138, 53, 255, 0.22);
+  background:
+    radial-gradient(circle at 70% 44%, rgba(138, 53, 255, 0.34), transparent 34%),
+    radial-gradient(circle at 26% 72%, rgba(43, 111, 255, 0.18), transparent 30%),
+    #030306;
+  box-shadow: 0 34px 100px rgba(0, 0, 0, 0.64), 0 0 60px rgba(138, 53, 255, 0.22);
+  isolation: isolate;
+}
+
+#skills .about-ai-card::before,
+#skills .about-ai-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+#skills .about-ai-card::before {
+  z-index: 1;
+  background:
+    radial-gradient(circle at 64% 42%, rgba(179, 104, 255, 0.14), transparent 17%),
+    linear-gradient(90deg, rgba(3, 3, 6, 0.08), transparent 46%, rgba(3, 3, 6, 0.24));
+}
+
+#skills .about-ai-card::after {
+  z-index: 2;
+  border: 1px solid rgba(179, 104, 255, 0.28);
+  border-radius: inherit;
+  box-shadow: inset 0 0 70px rgba(138, 53, 255, 0.14);
+}
+
+#skills .about-ai-card img {
+  width: 100%;
+  height: 560px;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center;
+  filter: none;
+  transform: scale(1.08);
+}
+
+.skill-visual-title,
+.skill-float {
+  position: absolute;
+  z-index: 3;
+}
+
+.skill-visual-title {
+  left: 52px;
+  bottom: 86px;
+}
+
+.skill-visual-title h2 {
+  max-width: 300px;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  text-transform: uppercase;
+}
+
+.skill-visual-title h2 span {
+  display: block;
+  color: var(--purple);
+}
+
+.skill-visual-title p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.skill-float {
+  min-width: 138px;
+  padding: 14px 17px;
+  border: 1px solid rgba(179, 104, 255, 0.42);
+  border-radius: 8px;
+  color: #fff;
+  background: rgba(9, 7, 18, 0.76);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.38), 0 0 28px rgba(138, 53, 255, 0.32);
+  backdrop-filter: blur(16px);
+}
+
+.skill-float strong,
+.skill-float span {
+  display: block;
+}
+
+.skill-float strong {
+  font-size: 1.32rem;
+  line-height: 1;
+}
+
+.skill-float span {
+  margin-top: 7px;
+  color: var(--purple-3);
+  font-size: 0.78rem;
+  font-weight: 900;
+}
+
+.skill-float-goal {
+  top: 44px;
+  left: 44px;
+}
+
+.skill-float-stats {
+  left: 56px;
+  bottom: 28px;
+}
+
+.skill-float-social {
+  right: 42px;
+  top: 92px;
+}
+
 .role-cards {
   display: flex;
   flex-wrap: nowrap;
@@ -1460,6 +1595,32 @@ h3 {
 
 .skill-bars.is-visible .skill-line:nth-child(6) i::before {
   animation-delay: 1100ms;
+}
+
+#skills .skill-bars {
+  gap: 42px;
+  padding: 0;
+}
+
+#skills .skill-line {
+  gap: 16px 20px;
+  font-size: 1.16rem;
+}
+
+#skills .skill-line span,
+#skills .skill-line strong {
+  font-weight: 900;
+}
+
+#skills .skill-line i {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.13);
+  box-shadow: inset 0 0 14px rgba(0, 0, 0, 0.36);
+}
+
+#skills .skill-line i::before {
+  background: linear-gradient(90deg, #8a35ff, #9f2fff);
+  box-shadow: 0 0 24px rgba(138, 53, 255, 0.58);
 }
 
 .process-row {
@@ -2216,6 +2377,20 @@ h3 {
     gap: 34px;
   }
 
+  .skills-showcase {
+    gap: 34px;
+    min-height: 0;
+  }
+
+  #skills .skill-visual,
+  #skills .about-ai-card {
+    min-height: 460px;
+  }
+
+  #skills .about-ai-card img {
+    height: 460px;
+  }
+
   .about-intro-visual {
     min-height: 390px;
   }
@@ -2394,6 +2569,57 @@ h3 {
   .journey-card {
     min-height: auto;
     padding: 20px;
+  }
+
+  #skills .skill-visual,
+  #skills .about-ai-card {
+    min-height: 360px;
+  }
+
+  #skills .about-ai-card img {
+    height: 360px;
+    transform: scale(1.12);
+  }
+
+  .skill-visual-title {
+    left: 24px;
+    bottom: 68px;
+  }
+
+  .skill-visual-title h2 {
+    font-size: 2rem;
+  }
+
+  .skill-float {
+    min-width: 112px;
+    padding: 11px 13px;
+  }
+
+  .skill-float strong {
+    font-size: 1.05rem;
+  }
+
+  .skill-float-goal {
+    top: 18px;
+    left: 16px;
+  }
+
+  .skill-float-stats {
+    left: 18px;
+    bottom: 18px;
+  }
+
+  .skill-float-social {
+    top: 52px;
+    right: 16px;
+  }
+
+  #skills .skill-bars {
+    gap: 28px;
+  }
+
+  #skills .skill-line {
+    font-size: 0.95rem;
   }
 
   .hero-grid {
