@@ -183,7 +183,7 @@ textarea {
   align-items: center;
   gap: 30px;
   padding: 20px 42px 19px 43px;
-  border-radius: 999px;
+  border-radius: 15px;
   background: #000000;
   box-shadow: 0 22px 54px rgba(0, 0, 0, 0.26);
   pointer-events: auto;
@@ -212,7 +212,7 @@ textarea {
 
 .brand strong {
   color: #fff;
-  font-size: 1.22rem;
+  font-size: 30px;
   font-weight: 900;
   letter-spacing: 0;
 }
